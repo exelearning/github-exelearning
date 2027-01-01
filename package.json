@@ -28,7 +28,7 @@
     "esbuild": "^0.28.2",
     "playwright": "^1.66.1",
     "typescript": "^7.1.2",
-    "wrangler": "^4.176.2"
+    "wrangler": "^4.177.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
